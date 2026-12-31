@@ -1,0 +1,11 @@
+# Google Colab, Python 3.13, 31 Aralık 2026
+# Colab bu paketlerin hepsini hazır getirir; orada ayrıca kurulum gerekmez.
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+pillow==13.0.0
+tqdm==4.67.3
+kagglehub==1.0.3

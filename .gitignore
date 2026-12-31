@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+# Veri ve model ağırlıkları depoya konmaz
+*.pt
+*.pth
+*.npz
+yuz128/
+yuz128.zip
+kaggle.json
