@@ -7,6 +7,8 @@ FET312 Derin Öğrenme final projesi, Topkapı Üniversitesi, Dr. Yıldız Karad
 | Mustafa Kerem San | 24040301010 | Veri hattı, temel model, A modeli ve testi, benzer kopya kontrolü |
 | Hamza Taha Çelik | 24040301006 | B1, B2 ve B3 modelleri ve testi, hata analizi |
 
+**Rapor:** [PDF](MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_ProjectReport.pdf) · **Sunum:** [PowerPoint](MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_Presentation.pptx) · **Video:** [YouTube](https://youtu.be/mkU9I3t8N4c), [MP4](MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_Presentation.mp4)
+
 **Araştırma sorusu:** ImageNet'te önceden eğitilmiş ResNet-18, StyleGAN ile üretilmiş sahte yüzleri aynı veriyle sıfırdan eğitilen bir CNN'den daha doğru tespit eder mi ve bu fark eğitim verisi azaldıkça (%100, %10, %1) nasıl değişir?
 
 ## Sonuç
