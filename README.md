@@ -30,7 +30,7 @@ B3 her veri miktarında en iyi modeldir. A'ya farkı %100 veride 5,4 puan, az ve
 Not defterleri Google Colab'da **numara sırasıyla** çalıştırılır. Her biri kendi ihtiyacını Google Drive'ınızdaki `MyDrive/deeptruth` klasöründen okur ve çıktısını oraya yazar.
 
 1. Aşağıdaki tablodan 1 numarayı açın, *Çalışma zamanı > Tümünü çalıştır* deyin ve Drive iznini verin.
-2. 2–7 için çalışma zamanı türünün **T4 GPU** olduğunu kontrol edin, sonra sırayla çalıştırın.
+2. 2–9 için çalışma zamanı türünün **T4 GPU** olduğunu kontrol edin, sonra sırayla çalıştırın.
 
 | No | İçerik | Donanım, yaklaşık süre | `MyDrive/deeptruth` içindeki çıktı | |
 |---|---|---|---|---|
@@ -41,6 +41,7 @@ Not defterleri Google Colab'da **numara sırasıyla** çalıştırılır. Her bi
 | 5 | B3: tam ince ayar (9 eğitim) | T4, ~1 saat 45 dk | `B3/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_5.ipynb) |
 | 6 | A ve temel modellerin test sonucu | T4, ~6 dk | `test/sonuclar_test.csv` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_6.ipynb) |
 | 7 | B modellerinin test sonucu | T4, ~10 dk | `test/test_sonuclari.csv` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_7.ipynb) |
+| 8 | Hata analizi (A ve B3) | T4, ~2 dk | `hata_analizi/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_8.ipynb) |
 | 9 | Benzer kopya kontrolü | T4 | `benzer_kopya/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_9.ipynb) |
 
 Süreler Colab'da T4 ile yapılan çalıştırmaya dayanır ve oturuma göre değişir. 2 numarada 8 denemelik ayar araması yorum satırı hâlindedir; yeniden çalıştırmak için `#` işaretlerini kaldırın.
@@ -71,7 +72,7 @@ B2 ve B3, aynı veri miktarı ve tohumla eğitilmiş B1 modelinden başlar. Alt 
 
 ## Ortam ve yeniden çalıştırma
 
-Yukarıdaki sonuçlar ve rapordaki sayılar Kaggle'da, Tesla T4 ile yapılan ilk eğitimlerdendir. 1–7 numaralı not defterleri 31 Aralık 2026'da Google Colab'da (Tesla T4) baştan sona yeniden çalıştırılmıştır. Depodaki not defterlerinde **bu yeniden çalıştırmanın** çıktıları görünür, bu yüzden sayılar rapordakilerden biraz farklıdır. Colab'daki test doğrulukları:
+Yukarıdaki sonuçlar ve rapordaki sayılar Kaggle'da, Tesla T4 ile yapılan ilk eğitimlerdendir. 1–8 numaralı not defterleri 31 Aralık 2026 – 1 Ocak 2027'de Google Colab'da (Tesla T4; 1 numara CPU) baştan sona yeniden çalıştırılmıştır. Depodaki not defterlerinde **bu yeniden çalıştırmanın** çıktıları görünür, bu yüzden sayılar rapordakilerden biraz farklıdır. Colab'daki test doğrulukları:
 
 | Model | %1 veri | %10 veri | %100 veri |
 |---|---|---|---|
