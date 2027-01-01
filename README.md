@@ -35,15 +35,15 @@ Not defterleri Google Colab'da **numara sırasıyla** çalıştırılır. Her bi
 | No | İçerik | Donanım, yaklaşık süre | `MyDrive/deeptruth` içindeki çıktı | |
 |---|---|---|---|---|
 | 1 | Veri hattı ve temel model | CPU, ~15 dk | `listeler/`, `temel/`, `deeptruth_ortak.py`, `yuz128.zip` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_1.ipynb) |
-| 2 | A modeli: sıfırdan CNN (9 eğitim) | T4, ~3 saat | `A/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_2.ipynb) |
-| 3 | B1: yalnız başlık (9 eğitim) | T4, 2–3 saat | `B1/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_3.ipynb) |
-| 4 | B2: kısmi ince ayar (9 eğitim) | T4, 2–3 saat | `B2/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_4.ipynb) |
-| 5 | B3: tam ince ayar (9 eğitim) | T4, 2–3 saat | `B3/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_5.ipynb) |
-| 6 | A ve temel modellerin test sonucu | T4 | `test/sonuclar_test.csv` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_6.ipynb) |
-| 7 | B modellerinin test sonucu | T4 | `test/test_sonuclari.csv` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_7.ipynb) |
+| 2 | A modeli: sıfırdan CNN (9 eğitim) | T4, ~1,5 saat | `A/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_2.ipynb) |
+| 3 | B1: yalnız başlık (9 eğitim) | T4, ~1,5 saat | `B1/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_3.ipynb) |
+| 4 | B2: kısmi ince ayar (9 eğitim) | T4, ~1,5 saat | `B2/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_4.ipynb) |
+| 5 | B3: tam ince ayar (9 eğitim) | T4, ~1 saat 45 dk | `B3/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_5.ipynb) |
+| 6 | A ve temel modellerin test sonucu | T4, ~6 dk | `test/sonuclar_test.csv` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_6.ipynb) |
+| 7 | B modellerinin test sonucu | T4, ~10 dk | `test/test_sonuclari.csv` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_7.ipynb) |
 | 9 | Benzer kopya kontrolü | T4 | `benzer_kopya/` | [Colab'da aç](https://colab.research.google.com/github/keremsan352/DeepTruth-FET312/blob/main/not_defterleri/MustafaKeremSan_24040301010_HamzaTahaCelik_24040301006_DeepTruth_FET312_9.ipynb) |
 
-Süreler Tesla T4'te yapılan çalıştırmalara dayanır ve oturuma göre değişir. 2 numarada 8 denemelik ayar araması yorum satırı hâlindedir; yeniden çalıştırmak için `#` işaretlerini kaldırın.
+Süreler Colab'da T4 ile yapılan çalıştırmaya dayanır ve oturuma göre değişir. 2 numarada 8 denemelik ayar araması yorum satırı hâlindedir; yeniden çalıştırmak için `#` işaretlerini kaldırın.
 
 Bütün modeller [`deeptruth_ortak.py`](deeptruth_ortak.py) dosyasındaki aynı veri okuma, dönüşüm, tahmin ve metrik kodunu kullanır. Bu dosyayı 1 numaralı not defteri kendisi oluşturur; burada okunması için duruyor.
 
@@ -69,9 +69,19 @@ Bütün modeller [`deeptruth_ortak.py`](deeptruth_ortak.py) dosyasındaki aynı 
 
 B2 ve B3, aynı veri miktarı ve tohumla eğitilmiş B1 modelinden başlar. Alt kümeler tohum 42 ile seçilmiştir. Ayar ve model seçimi doğrulama kümesine göre yapılmıştır; test kümesi hiçbir seçimde kullanılmamıştır.
 
-## Ortam
+## Ortam ve yeniden çalıştırma
 
-Raporlanan sonuçlar Kaggle'da Tesla T4 ile üretilmiştir. [`requirements.txt`](requirements.txt), not defterlerinin denendiği Colab ortamının sürümlerini verir. Donanım ve kütüphane sürümü farkı sonuçları küçük miktarda değiştirebilir.
+Yukarıdaki sonuçlar ve rapordaki sayılar Kaggle'da, Tesla T4 ile yapılan ilk eğitimlerdendir. 1–7 numaralı not defterleri 31 Aralık 2026'da Google Colab'da (Tesla T4) baştan sona yeniden çalıştırılmıştır. Depodaki not defterlerinde **bu yeniden çalıştırmanın** çıktıları görünür, bu yüzden sayılar rapordakilerden biraz farklıdır. Colab'daki test doğrulukları:
+
+| Model | %1 veri | %10 veri | %100 veri |
+|---|---|---|---|
+| Lojistik regresyon | 0,657 | 0,728 | 0,759 |
+| A: sıfırdan CNN | 0,631 ± 0,025 | 0,777 ± 0,029 | 0,950 ± 0,008 |
+| B1: yalnız başlık | 0,709 ± 0,001 | 0,746 ± 0,005 | 0,764 ± 0,001 |
+| B2: kısmi ince ayar | 0,751 ± 0,001 | 0,852 ± 0,005 | 0,960 ± 0,002 |
+| B3: tam ince ayar | 0,760 ± 0,002 | 0,887 ± 0,008 | 0,990 ± 0,001 |
+
+B3 yine her veri miktarında en iyi modeldir. Aynı tohumla bile küçük farklar çıkması beklenir, çünkü kütüphane sürümleri ve çalışma ortamı farklıdır. [`requirements.txt`](requirements.txt) bu Colab ortamının sürümlerini verir. 9 numaralı not defterindeki çıktılar Kaggle çalıştırmasındandır.
 
 ## Kaynaklar
 
